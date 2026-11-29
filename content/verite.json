@@ -352,7 +352,8 @@
    "Quelle est la photo de toi que tu as gardée uniquement parce que tu t'y trouves irrésistible ?",
    "{p}, avoue à {q} le message que tu as déjà failli écrire à quelqu'un de ce groupe sans jamais oser.",
    "{p}, avoue à {q} la tenue dans laquelle tu le ou la trouves le plus attirant·e.",
-   "{p}, avoue à {q} le détail de sa voix ou de son rire qui te fait de l'effet."
+   "{p}, avoue à {q} le détail de sa voix ou de son rire qui te fait de l'effet.",
+   "{p}, avoue à {q} la première chose que tu as remarquée chez lui ou elle la toute première fois."
   ],
   "Explicite": [
    "{p}, confesse au groupe un plan d'un soir que tu regrettes.",
@@ -534,7 +535,8 @@
    "Quelle est la chose la plus coquine que tu aies faite pendant un appel vidéo ?",
    "{p}, avoue à {q} la partie de ton corps que tu préfères qu'on regarde pendant un moment intime.",
    "{p}, avoue à {q} le scénario coquin que tu t'es déjà imaginé avec quelqu'un de cette partie.",
-   "{p}, avoue à {q} le moment de la soirée où tu as eu une pensée pas très sage à son sujet."
+   "{p}, avoue à {q} le moment de la soirée où tu as eu une pensée pas très sage à son sujet.",
+   "{p}, avoue à {q} le geste précis qui te fait perdre tous tes moyens dans un moment intime."
   ]
  },
  "adult": false,
@@ -610,7 +612,8 @@
    "{p}, avoue à {q} la scène torride que tu as déjà imaginée avec lui ou elle, même une seconde.",
    "{p}, avoue à {q} le fantasme que tu as déjà réalisé et que tu referais demain sans hésiter.",
    "{p}, avoue à {q} le lieu le plus insolite où tu rêverais de faire l'amour un jour.",
-   "{p}, avoue à {q} le scénario coquin que tu t'es déjà imaginé avec quelqu'un de cette partie."
+   "{p}, avoue à {q} le scénario coquin que tu t'es déjà imaginé avec quelqu'un de cette partie.",
+   "{p}, avoue à {q} le geste précis qui te fait perdre tous tes moyens dans un moment intime."
   ]
  },
  "orig": {

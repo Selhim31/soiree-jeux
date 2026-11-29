@@ -122,7 +122,11 @@
    "Estimez combien de recettes {p} a enregistrées sur les réseaux sans jamais en cuisiner une seule !",
    "Estimez combien d'onglets {p} a ouverts en ce moment sur son téléphone !",
    "Devinez combien de fois {p} a changé de coupe de cheveux ces cinq dernières années !",
-   "Estimez combien de notes vocales {p} a envoyées cette semaine !"
+   "Estimez combien de notes vocales {p} a envoyées cette semaine !",
+   "Estimez combien de réveils {p} programme en moyenne chaque matin !",
+   "Devinez combien d'applications {p} a sur son téléphone sans jamais les ouvrir !",
+   "Estimez combien de fois {p} a dit « j'arrive dans cinq minutes » en étant encore chez soi !",
+   "Devinez combien de paires de chaussures {p} possède vraiment, en comptant celles du placard !"
   ],
   "Coquin": [
    "Estimez l'âge de {p} à son premier baiser !",
@@ -242,7 +246,11 @@
    "Estimez combien de stories {p} a publiées uniquement pour qu'une personne précise les voie !",
    "Estimez combien de fois {p} a relu une conversation avec un crush avant de dormir !",
    "Devinez combien de rendez-vous {p} a déjà annulés à la dernière minute par trac !",
-   "Estimez combien de secondes {p} tient en regardant quelqu'un qui lui plaît droit dans les yeux !"
+   "Estimez combien de secondes {p} tient en regardant quelqu'un qui lui plaît droit dans les yeux !",
+   "Estimez combien de fois {p} a déjà regardé la story d'un crush plus d'une fois en une journée !",
+   "Devinez combien de minutes {p} met à choisir sa tenue avant un rendez-vous qui compte !",
+   "Estimez combien de personnes de son répertoire {p} a déjà « liké par erreur » en fouillant un profil !",
+   "Devinez combien de surnoms affectueux {p} a déjà reçus de ses différent·es partenaires !"
   ],
   "Explicite": [
    "Estimez le nombre de partenaires de {p} !",
@@ -362,7 +370,11 @@
    "Devinez combien de fois {p} a déjà dû changer les draps au beau milieu de la nuit !",
    "Estimez combien de fois {p} a déjà fait l'amour en une seule nuit, record personnel !",
    "Devinez combien de minutes ont duré les plus longs préliminaires de {p} !",
-   "Estimez combien de messages coquins {p} a envoyés le mois dernier !"
+   "Estimez combien de messages coquins {p} a envoyés le mois dernier !",
+   "Estimez combien de lieux différents, hors chambre, {p} a déjà testés pour un moment intime !",
+   "Devinez combien de tenues ou accessoires coquins {p} possède en ce moment !",
+   "Estimez combien de fois {p} a déjà fait monter la température par message sans jamais passer à l'acte !",
+   "Devinez à quel âge {p} a reçu son premier message vraiment osé !"
   ]
  },
  "gold": {
@@ -434,7 +446,8 @@
    "Devinez combien de jouets coquins {p} a possédés au total depuis le premier !",
    "Devinez combien de minutes {p} a déjà tenu à se retenir, juste pour faire durer le plaisir !",
    "Devinez combien de sous-vêtements coquins {p} possède sans les avoir encore jamais portés !",
-   "Estimez combien de fois {p} a déjà fait l'amour en une seule nuit, record personnel !"
+   "Estimez combien de fois {p} a déjà fait l'amour en une seule nuit, record personnel !",
+   "Devinez combien de tenues ou accessoires coquins {p} possède en ce moment !"
   ]
  },
  "orig": {
