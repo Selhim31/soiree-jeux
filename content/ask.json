@@ -137,7 +137,8 @@
    "Quel est le dernier truc qui t'a fait rire tout·e seul·e au point qu'on te regarde bizarrement ?",
    "Quelle est l'habitude d'un de tes proches que tu as fini par copier sans t'en rendre compte ?",
    "Si tu pouvais revivre une seule journée de cette année, laquelle choisirais-tu et pourquoi ?",
-   "Quel objet de ton enfance gardes-tu encore aujourd'hui sans oser l'avouer ?"
+   "Quel objet de ton enfance gardes-tu encore aujourd'hui sans oser l'avouer ?",
+   "Quelle petite victoire de cette semaine te rend secrètement très fier·ère ?"
   ],
   "Coquin": [
    "Qui est la personne la plus attirante de ce groupe selon toi ?",
@@ -407,7 +408,9 @@
    "Quelle est la chose la plus audacieuse que tu aies proposée par message à quelqu'un ?",
    "Quelle est la pièce de la maison, hors chambre, où tu as le plus envie de te laisser aller ?",
    "Quel est le message coquin que tu as déjà écrit puis effacé avant de l'envoyer ?",
-   "Quelle est la chose que tu aimes qu'on te fasse mais que tu n'oses jamais demander à voix haute ?"
+   "Quelle est la chose que tu aimes qu'on te fasse mais que tu n'oses jamais demander à voix haute ?",
+   "Quel est le moment le plus inattendu où le désir t'a pris d'un coup, en pleine journée ?",
+   "Quelle limite pensais-tu avoir avant de découvrir que tu avais envie de la franchir ?"
   ]
  },
  "gold": {
@@ -459,7 +462,8 @@
    "Quelle est la scène d'un film qui t'a donné une idée précise pour ta prochaine nuit à deux ?",
    "Quel est le jouet coquin que tu n'as jamais essayé mais qui te fait de l'œil ?",
    "Quelle est la chose la plus audacieuse que tu aies proposée par message à quelqu'un ?",
-   "Quelle est la chose que tu aimes qu'on te fasse mais que tu n'oses jamais demander à voix haute ?"
+   "Quelle est la chose que tu aimes qu'on te fasse mais que tu n'oses jamais demander à voix haute ?",
+   "Quelle limite pensais-tu avoir avant de découvrir que tu avais envie de la franchir ?"
   ]
  },
  "orig": {

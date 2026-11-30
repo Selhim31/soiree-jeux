@@ -72,8 +72,7 @@
    "Dans un sauna privé, juste avant de plonger dans la neige|chaud,insolite,eau,risque",
    "Sur le toit-terrasse d'un hôtel de luxe, sous les étoiles|hotel,luxe,hauteur,nuit,dehors",
    "Dans une cabane de pêcheur au bord d'un lac, à l'aube|nature,eau,dehors,insolite",
-   "Dans une piscine privée éclairée à la bougie, en pleine nuit|eau,nuit,luxe,chaud",
-   "Dans un chalet isolé, devant la cheminée, pendant une tempête de neige|voyage,nuit,chaud,insolite"
+   "Dans une piscine privée éclairée à la bougie, en pleine nuit|eau,nuit,luxe,chaud"
   ],
   "Tenue": [
    "De la lingerie en dentelle, à retirer avec les dents|lingerie,doux,minimal",
@@ -139,7 +138,10 @@
    "Une chemise blanche trop grande, empruntée et à moitié boutonnée|quotidien,minimal,doux",
    "Un peignoir en soie à peine noué, rien en dessous|doux,minimal,lingerie",
    "Une chemise en satin noir à même la peau, rien d'autre|chic,noir,lingerie,minimal",
-   "Un body en dentelle caché sous un long manteau fermé|lingerie,chic,accessoire"
+   "Un body en dentelle caché sous un long manteau fermé|lingerie,chic,accessoire",
+   "Une chemise blanche trop grande, boutonnée de travers, rien d'autre|quotidien,minimal,doux",
+   "Un tailleur strict avec des bas résille cachés dessous|chic,noir,lingerie,chaussures",
+   "Un kimono en soie rouge noué à la taille, rien en dessous|doux,couleur,minimal"
   ],
   "Jeu de rôle": [
    "Le patron et l'assistant(e) qui reste tard pour lui plaire|autorite,metier,travail,interdit",
@@ -205,7 +207,10 @@
    "Le sculpteur et son modèle, séance de pose qui dérape|metier,seduction,inconnus",
    "Le parfumeur et sa cliente, essai sur la peau en boutique fermée|metier,seduction,inconnus,interdit",
    "Le guide de musée et le dernier visiteur, salle fermée|metier,inconnus,interdit,seduction",
-   "Le barman et le dernier client, bar fermé à clé|service,inconnus,nuit,seduction"
+   "Le barman et le dernier client, bar fermé à clé|service,inconnus,nuit,seduction",
+   "La sculptrice et son modèle, atelier fermé après minuit|metier,seduction,interdit,nuit",
+   "Deux inconnus coincés une heure dans un ascenseur en panne|inconnus,interdit,seduction",
+   "Le pilote et son passager, escale d'une nuit à l'hôtel|metier,uniforme,voyage,nuit"
   ],
   "Ambiance": [
    "Les yeux bandés, à deviner chaque caresse|sens,attente,controle",
@@ -271,7 +276,10 @@
    "Un dîner où chaque bouchée se donne à la main, yeux bandés|nourriture,sens,jeu,attente",
    "Une playlist choisie à deux, un vêtement en moins à chaque chanson|musique,jeu,attente,duree",
    "Un massage à l'huile chaude, sans droit de toucher en retour|sens,attente,douceur,jeu",
-   "Une douche à deux, lumière tamisée et gel parfumé|bain,lumiere,sens,douceur"
+   "Une douche à deux, lumière tamisée et gel parfumé|bain,lumiere,sens,douceur",
+   "Un dîner aux chandelles où chaque bouchée se donne à la main|nourriture,sens,lumiere,jeu",
+   "Une nuit où l'un décide tout, l'autre dit oui ou stop|controle,jeu,attente",
+   "Un réveil tout en douceur, par des baisers le long du dos|matin,douceur,surprise,sens"
   ],
   "Gages": [
    "Fais un massage de 3 minutes au gagnant.",

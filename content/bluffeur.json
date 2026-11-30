@@ -75,7 +75,11 @@
    "Quel pays visiterais-tu demain ?|Quel pays ne visiterais-tu pour rien au monde ?",
    "Quel animal aimerais-tu être ?|Quel animal te fait le plus peur ?",
    "Quel bruit te détend instantanément ?|Quel bruit te rend fou ou folle en deux secondes ?",
-   "Quelle saison préfères-tu ?|Quelle saison détestes-tu ?"
+   "Quelle saison préfères-tu ?|Quelle saison détestes-tu ?",
+   "Quel jeu de société te rend le plus compétitif·ve ?|Quel jeu de société refuses-tu de rejouer ?",
+   "Quel cadeau t'a le plus touché·e ?|Quel cadeau as-tu fait semblant d'aimer ?",
+   "Quelle appli utilises-tu le plus ?|Quelle appli supprimerais-tu en premier ?",
+   "Quelle chanson mets-tu pour te donner du courage ?|Quelle chanson te donne envie de changer de station ?"
   ],
   "Proches": [
    "Combien de temps tu pourrais rester sous la douche ?|Combien de temps tu pourrais rester dans un bain ?",
@@ -143,7 +147,6 @@
    "Combien de mugs as-tu dans tes placards ?|Combien de mugs utilises-tu vraiment ?",
    "Combien de groupes de discussion as-tu sur ton téléphone ?|Combien de groupes de discussion as-tu mis en sourdine ?",
    "Combien de photos prends-tu pendant des vacances ?|Combien de photos de vacances as-tu vraiment regardées ensuite ?",
-   "Combien de paires de chaussures possèdes-tu ?|Combien de paires de chaussures portes-tu vraiment ?",
    "Combien d'applications as-tu sur ton téléphone ?|Combien d'applications ouvres-tu chaque jour ?",
    "Quel métier rêvais-tu de faire enfant ?|Quel métier aimerais-tu essayer pendant une semaine ?",
    "Quel sport aimerais-tu maîtriser ?|Quel sport aimerais-tu essayer une seule fois ?"
@@ -214,9 +217,12 @@
    "Combien de tasses de café bois-tu un jour de semaine ?|Combien de tasses de café bois-tu un jour de week-end ?",
    "Combien de fois appuies-tu sur « rappel » de ton réveil en semaine ?|Combien de fois appuies-tu sur « rappel » de ton réveil le week-end ?",
    "Combien de minutes mets-tu à te préparer pour un rendez-vous ?|Combien de minutes mets-tu à te préparer pour un dîner entre amis ?",
-   "À quelle heure te couches-tu en semaine ?|À quelle heure te couches-tu le week-end ?",
    "Quelle est ta pièce préférée chez toi ?|Dans quelle pièce de chez toi passes-tu le plus de temps ?",
-   "Quel est ton film réconfort ?|Quel film pourrais-tu revoir sans te lasser ?"
+   "Quel est ton film réconfort ?|Quel film pourrais-tu revoir sans te lasser ?",
+   "Combien de réveils programmes-tu le matin ?|Combien de minutes mets-tu à sortir du lit ?",
+   "Dans quel ordre ranges-tu tes courses en rentrant ?|Par quel rayon commences-tu au supermarché ?",
+   "Quel est ton plat préféré au restaurant ?|Quel plat commandes-tu le plus souvent en livraison ?",
+   "Quelle est ta garniture de pizza préférée ?|Quelle garniture ajoutes-tu toujours en supplément ?"
   ],
   "Gages": [
    "Imite le Bluffeur démasqué d'un film policier pendant 15 secondes.",
@@ -280,7 +286,12 @@
    "Imite face caméra un influenceur qui déballe l'objet le plus banal de ta pièce.",
    "Chante le refrain de ta chanson préférée en remplaçant toutes les paroles par « miaou ».",
    "Présente la météo de demain face caméra comme un·e présentateur·rice beaucoup trop dramatique.",
-   "Commente en direct, façon match de foot, quelqu'un du groupe en train de boire une gorgée."
+   "Commente en direct, façon match de foot, quelqu'un du groupe en train de boire une gorgée.",
+   "Résume le dernier film que tu as vu en trois mots seulement, puis laisse le groupe deviner le titre.",
+   "Fais une publicité de vingt secondes pour vendre la chaussette que tu portes.",
+   "Fais un compliment sincère à chaque joueur, un par un, sans jamais répéter le même.",
+   "Danse dix secondes sans t'arrêter sur la musique que le groupe choisit pour toi.",
+   "Montre à la caméra l'objet le plus étrange de ta pièce et invente son histoire en vingt secondes."
   ]
  }
 }

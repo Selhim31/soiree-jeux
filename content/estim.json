@@ -126,7 +126,11 @@
    "Estimez combien de réveils {p} programme en moyenne chaque matin !",
    "Devinez combien d'applications {p} a sur son téléphone sans jamais les ouvrir !",
    "Estimez combien de fois {p} a dit « j'arrive dans cinq minutes » en étant encore chez soi !",
-   "Devinez combien de paires de chaussures {p} possède vraiment, en comptant celles du placard !"
+   "Devinez combien de paires de chaussures {p} possède vraiment, en comptant celles du placard !",
+   "Estimez combien de bougies parfumées {p} a allumées cette année !",
+   "Estimez combien de fois {p} repousse son réveil avant de vraiment se lever le matin !",
+   "Devinez combien de plantes {p} a déjà laissé mourir chez lui ou chez elle !",
+   "Estimez combien de photos {p} a dans sa galerie en ce moment !"
   ],
   "Coquin": [
    "Estimez l'âge de {p} à son premier baiser !",
@@ -397,7 +401,8 @@
    "Estimez le nombre de recettes que {p} sait faire sans regarder !",
    "Estimez le nombre de films vus au cinéma par {p} cette année !",
    "Estimez le nombre d'onglets ouverts sur le navigateur de {p} !",
-   "Estimez le nombre de séries que {p} a regardées cette année !"
+   "Estimez le nombre de séries que {p} a regardées cette année !",
+   "Devinez combien de plantes {p} a déjà laissé mourir chez lui ou chez elle !"
   ],
   "Coquin": [
    "Estimez le nombre de bisous dans le cou reçus par {p} cette semaine !",
