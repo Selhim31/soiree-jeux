@@ -157,7 +157,9 @@
    "Équipe {t} : faites deviner un personnage historique en 5 indices.",
    "Équipe {t} : recréez la pochette d'un album célèbre face caméra.",
    "Équipe {t} : inventez un jingle publicitaire de 10 secondes pour un produit inventé.",
-   "Équipe {t} : inventez en 30 secondes le slogan d'une appli de rencontre complètement absurde."
+   "Équipe {t} : inventez en 30 secondes le slogan d'une appli de rencontre complètement absurde.",
+   "Équipe {t} : trouvez 5 objets ronds autour de vous et montrez-les à la caméra en 30 secondes.",
+   "Équipe {t} : reproduisez ensemble face caméra le cri d'un animal choisi par l'équipe adverse, les autres devinent."
   ]
  },
  "img": "/img/equipe.webp",

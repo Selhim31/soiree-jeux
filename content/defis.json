@@ -679,7 +679,9 @@
    "{p}, envoie à {q} une photo de ta nuque ou de ton épaule dénudée, rien de plus (avec son accord).",
    "{p}, envoie à {q} un vocal de 10 secondes où tu dis son prénom de ta voix la plus séduisante (avec son accord).",
    "{p}, envoie à {q} un vocal où tu décris à voix basse la tenue que tu portes en ce moment (avec son accord).",
-   "{p}, envoie à {q} une photo de ton regard le plus intense, éclairé seulement par la lumière de ton téléphone (avec son accord)."
+   "{p}, envoie à {q} une photo de ton regard le plus intense, éclairé seulement par la lumière de ton téléphone (avec son accord).",
+   "{p}, regarde {q} dans la caméra et décris-lui en dix secondes, sans sourire, le parfum que tu aimerais sentir dans son cou.",
+   "{p}, envoie à {q} une photo de ton verre posé contre tes lèvres, regard par-dessus, rien d'autre dans le cadre (avec son accord)."
   ],
   "Explicite": [
    "{p}, enlève deux vêtements choisis par {q}, caméra on.",
@@ -972,7 +974,10 @@
    "{p}, envoie à {q} une vidéo de 10 secondes où tu décris à voix basse ce que tu lui ferais s'il ou elle était là (avec son accord).",
    "{p}, envoie à {q} une photo de toi dans ta tenue la plus osée, visage caché si tu préfères (avec son accord).",
    "{p}, envoie à {q} un message qui décrit en trois phrases le premier endroit où tu l'embrasserais (avec son accord).",
-   "{p}, envoie à {q} un vocal de 15 secondes où tu racontes ce que tu porterais sous ton manteau pour le ou la retrouver (avec son accord)."
+   "{p}, envoie à {q} un vocal de 15 secondes où tu racontes ce que tu porterais sous ton manteau pour le ou la retrouver (avec son accord).",
+   "{p}, programme pour {q} un message qui arrivera dans une heure et qui raconte ce que tu aurais aimé faire avec lui ou elle pendant cette heure-là (avec son accord).",
+   "{p}, dis à {q}, d'une voix lente, la phrase la plus osée que tu puisses inventer sans utiliser un seul mot vulgaire.",
+   "{p}, envoie à {q} un message classant, du plus doux au plus brûlant, les trois endroits où tu voudrais sentir ses lèvres (avec son accord)."
   ]
  },
  "adult": false,
@@ -1070,7 +1075,8 @@
    "{p}, prends en photo ton reflet dans un miroir, visage caché par ton téléphone, dans ta pose la plus assurée, et envoie-la à {q} (avec son accord).",
    "{p}, écris à {q} en message privé un compliment coquin de trois mots, sans aucun emoji (avec son accord).",
    "{p}, envoie à {q} un vocal de 10 secondes où tu dis son prénom de ta voix la plus séduisante (avec son accord).",
-   "{p}, envoie à {q} une photo de ton regard le plus intense, éclairé seulement par la lumière de ton téléphone (avec son accord)."
+   "{p}, envoie à {q} une photo de ton regard le plus intense, éclairé seulement par la lumière de ton téléphone (avec son accord).",
+   "{p}, envoie à {q} une photo de ton verre posé contre tes lèvres, regard par-dessus, rien d'autre dans le cadre (avec son accord)."
   ],
   "Explicite": [
    "{p}, montre-toi en lingerie ou caleçon dans ta pose la plus sexy 10 secondes, filme-toi et envoie la vidéo à {q} (avec son accord).",
@@ -1151,7 +1157,9 @@
    "{p}, envoie à {q} une photo de toi en sous-vêtements devant le miroir, visage caché si tu veux (avec son accord).",
    "{p}, envoie à {q} une vidéo de 10 secondes où tu décris à voix basse ce que tu lui ferais s'il ou elle était là (avec son accord).",
    "{p}, envoie à {q} une photo de toi dans ta tenue la plus osée, visage caché si tu préfères (avec son accord).",
-   "{p}, envoie à {q} un vocal de 15 secondes où tu racontes ce que tu porterais sous ton manteau pour le ou la retrouver (avec son accord)."
+   "{p}, envoie à {q} un vocal de 15 secondes où tu racontes ce que tu porterais sous ton manteau pour le ou la retrouver (avec son accord).",
+   "{p}, programme pour {q} un message qui arrivera dans une heure et qui raconte ce que tu aurais aimé faire avec lui ou elle pendant cette heure-là (avec son accord).",
+   "{p}, envoie à {q} un message classant, du plus doux au plus brûlant, les trois endroits où tu voudrais sentir ses lèvres (avec son accord)."
   ]
  },
  "orig": {

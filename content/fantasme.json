@@ -72,7 +72,10 @@
    "Dans un sauna privé, juste avant de plonger dans la neige|chaud,insolite,eau,risque",
    "Sur le toit-terrasse d'un hôtel de luxe, sous les étoiles|hotel,luxe,hauteur,nuit,dehors",
    "Dans une cabane de pêcheur au bord d'un lac, à l'aube|nature,eau,dehors,insolite",
-   "Dans une piscine privée éclairée à la bougie, en pleine nuit|eau,nuit,luxe,chaud"
+   "Dans une piscine privée éclairée à la bougie, en pleine nuit|eau,nuit,luxe,chaud",
+   "Dans un wagon-lit de train de nuit, rideau bien tiré|transport,nuit,voyage,insolite",
+   "Dans un observatoire astronomique désert, sous la coupole ouverte|nuit,insolite,hauteur,risque",
+   "Sur un voilier ancré dans une crique déserte, au coucher du soleil|eau,dehors,nature,luxe,voyage"
   ],
   "Tenue": [
    "De la lingerie en dentelle, à retirer avec les dents|lingerie,doux,minimal",
@@ -141,7 +144,9 @@
    "Un body en dentelle caché sous un long manteau fermé|lingerie,chic,accessoire",
    "Une chemise blanche trop grande, boutonnée de travers, rien d'autre|quotidien,minimal,doux",
    "Un tailleur strict avec des bas résille cachés dessous|chic,noir,lingerie,chaussures",
-   "Un kimono en soie rouge noué à la taille, rien en dessous|doux,couleur,minimal"
+   "Un kimono en soie rouge noué à la taille, rien en dessous|doux,couleur,minimal",
+   "Un pull en grosse maille porté comme une robe, jambes nues|doux,quotidien,minimal",
+   "Une combinaison de sport moulante, fermeture éclair à moitié descendue|sport,noir,minimal"
   ],
   "Jeu de rôle": [
    "Le patron et l'assistant(e) qui reste tard pour lui plaire|autorite,metier,travail,interdit",
@@ -210,7 +215,9 @@
    "Le barman et le dernier client, bar fermé à clé|service,inconnus,nuit,seduction",
    "La sculptrice et son modèle, atelier fermé après minuit|metier,seduction,interdit,nuit",
    "Deux inconnus coincés une heure dans un ascenseur en panne|inconnus,interdit,seduction",
-   "Le pilote et son passager, escale d'une nuit à l'hôtel|metier,uniforme,voyage,nuit"
+   "Le pilote et son passager, escale d'une nuit à l'hôtel|metier,uniforme,voyage,nuit",
+   "Le moniteur de plongée et sa cliente, seuls sur le bateau|metier,voyage,seduction,interdit",
+   "Deux ex-collègues qui se recroisent au mariage d'un ami|connus,seduction,travail"
   ],
   "Ambiance": [
    "Les yeux bandés, à deviner chaque caresse|sens,attente,controle",
@@ -279,7 +286,9 @@
    "Une douche à deux, lumière tamisée et gel parfumé|bain,lumiere,sens,douceur",
    "Un dîner aux chandelles où chaque bouchée se donne à la main|nourriture,sens,lumiere,jeu",
    "Une nuit où l'un décide tout, l'autre dit oui ou stop|controle,jeu,attente",
-   "Un réveil tout en douceur, par des baisers le long du dos|matin,douceur,surprise,sens"
+   "Un réveil tout en douceur, par des baisers le long du dos|matin,douceur,surprise,sens",
+   "Une playlist lente, avec interdiction d'aller plus vite que la musique|musique,attente,controle,duree",
+   "Une soirée où chaque vêtement retiré se gagne à pile ou face|jeu,attente,surprise"
   ],
   "Gages": [
    "Fais un massage de 3 minutes au gagnant.",

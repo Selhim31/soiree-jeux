@@ -134,7 +134,9 @@
    "Remarque tout de suite quand quelqu'un se sent mis à l'écart",
    "Répond toujours présent·e quand il faut aider à déménager",
    "Sait mettre tout le monde à l'aise dès qu'il ou elle arrive quelque part",
-   "Garde son calme quand tout part en vrille autour"
+   "Garde son calme quand tout part en vrille autour",
+   "Se souvient de ton anniversaire sans avoir besoin d'une notification",
+   "Ose dire les choses en face, mais toujours avec tact"
   ],
   "Défauts": [
    "Têtu(e)",
@@ -263,7 +265,9 @@
    "Promet de se coucher tôt et finit à trois heures sur son téléphone",
    "Dit « juste un épisode » et finit la saison entière",
    "Annule au dernier moment avec une excuse très créative",
-   "Coupe la parole pour raconter une histoire encore meilleure"
+   "Coupe la parole pour raconter une histoire encore meilleure",
+   "Écrit dix messages d'affilée au lieu d'un seul paragraphe",
+   "Répond « on verra » à toutes les invitations sans jamais trancher"
   ]
  }
 }

@@ -79,7 +79,8 @@
    "Quel jeu de société te rend le plus compétitif·ve ?|Quel jeu de société refuses-tu de rejouer ?",
    "Quel cadeau t'a le plus touché·e ?|Quel cadeau as-tu fait semblant d'aimer ?",
    "Quelle appli utilises-tu le plus ?|Quelle appli supprimerais-tu en premier ?",
-   "Quelle chanson mets-tu pour te donner du courage ?|Quelle chanson te donne envie de changer de station ?"
+   "Quelle chanson mets-tu pour te donner du courage ?|Quelle chanson te donne envie de changer de station ?",
+   "Quel film peux-tu revoir sans jamais te lasser ?|Quel film as-tu abandonné au bout de vingt minutes ?"
   ],
   "Proches": [
    "Combien de temps tu pourrais rester sous la douche ?|Combien de temps tu pourrais rester dans un bain ?",
@@ -149,7 +150,9 @@
    "Combien de photos prends-tu pendant des vacances ?|Combien de photos de vacances as-tu vraiment regardées ensuite ?",
    "Combien d'applications as-tu sur ton téléphone ?|Combien d'applications ouvres-tu chaque jour ?",
    "Quel métier rêvais-tu de faire enfant ?|Quel métier aimerais-tu essayer pendant une semaine ?",
-   "Quel sport aimerais-tu maîtriser ?|Quel sport aimerais-tu essayer une seule fois ?"
+   "Quel sport aimerais-tu maîtriser ?|Quel sport aimerais-tu essayer une seule fois ?",
+   "Combien de clés as-tu sur ton trousseau ?|Combien de ces clés sais-tu encore à quoi elles servent ?",
+   "Combien de bonnets as-tu ?|Combien de paires de gants as-tu ?"
   ],
   "Très proches": [
    "Combien de cafés tu bois par jour ?|Combien de verres d'eau tu bois par jour ?",
@@ -222,7 +225,8 @@
    "Combien de réveils programmes-tu le matin ?|Combien de minutes mets-tu à sortir du lit ?",
    "Dans quel ordre ranges-tu tes courses en rentrant ?|Par quel rayon commences-tu au supermarché ?",
    "Quel est ton plat préféré au restaurant ?|Quel plat commandes-tu le plus souvent en livraison ?",
-   "Quelle est ta garniture de pizza préférée ?|Quelle garniture ajoutes-tu toujours en supplément ?"
+   "Quelle est ta garniture de pizza préférée ?|Quelle garniture ajoutes-tu toujours en supplément ?",
+   "À quelle heure prends-tu ton petit-déjeuner le week-end ?|À quelle heure prends-tu ton déjeuner le week-end ?"
   ],
   "Gages": [
    "Imite le Bluffeur démasqué d'un film policier pendant 15 secondes.",
@@ -291,7 +295,9 @@
    "Fais une publicité de vingt secondes pour vendre la chaussette que tu portes.",
    "Fais un compliment sincère à chaque joueur, un par un, sans jamais répéter le même.",
    "Danse dix secondes sans t'arrêter sur la musique que le groupe choisit pour toi.",
-   "Montre à la caméra l'objet le plus étrange de ta pièce et invente son histoire en vingt secondes."
+   "Montre à la caméra l'objet le plus étrange de ta pièce et invente son histoire en vingt secondes.",
+   "Présente ton téléphone comme une relique sacrée exposée dans un musée, en vingt secondes.",
+   "Fais le bruitage complet d'une porte qui grince, d'un orage et d'un chat en colère, en quinze secondes."
   ]
  }
 }
