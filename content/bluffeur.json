@@ -80,7 +80,8 @@
    "Quel cadeau t'a le plus touché·e ?|Quel cadeau as-tu fait semblant d'aimer ?",
    "Quelle appli utilises-tu le plus ?|Quelle appli supprimerais-tu en premier ?",
    "Quelle chanson mets-tu pour te donner du courage ?|Quelle chanson te donne envie de changer de station ?",
-   "Quel film peux-tu revoir sans jamais te lasser ?|Quel film as-tu abandonné au bout de vingt minutes ?"
+   "Quel film peux-tu revoir sans jamais te lasser ?|Quel film as-tu abandonné au bout de vingt minutes ?",
+   "Quel plat sais-tu cuisiner les yeux fermés ?|Quel plat as-tu raté au point de le jeter ?"
   ],
   "Proches": [
    "Combien de temps tu pourrais rester sous la douche ?|Combien de temps tu pourrais rester dans un bain ?",
@@ -152,7 +153,9 @@
    "Quel métier rêvais-tu de faire enfant ?|Quel métier aimerais-tu essayer pendant une semaine ?",
    "Quel sport aimerais-tu maîtriser ?|Quel sport aimerais-tu essayer une seule fois ?",
    "Combien de clés as-tu sur ton trousseau ?|Combien de ces clés sais-tu encore à quoi elles servent ?",
-   "Combien de bonnets as-tu ?|Combien de paires de gants as-tu ?"
+   "Combien de bonnets as-tu ?|Combien de paires de gants as-tu ?",
+   "Combien de paires de lunettes de soleil as-tu ?|Combien de paires de lunettes de soleil as-tu cassées ou perdues ?",
+   "Combien de tote bags as-tu chez toi ?|Combien de boîtes de conserve as-tu dans tes placards ?"
   ],
   "Très proches": [
    "Combien de cafés tu bois par jour ?|Combien de verres d'eau tu bois par jour ?",
@@ -226,7 +229,8 @@
    "Dans quel ordre ranges-tu tes courses en rentrant ?|Par quel rayon commences-tu au supermarché ?",
    "Quel est ton plat préféré au restaurant ?|Quel plat commandes-tu le plus souvent en livraison ?",
    "Quelle est ta garniture de pizza préférée ?|Quelle garniture ajoutes-tu toujours en supplément ?",
-   "À quelle heure prends-tu ton petit-déjeuner le week-end ?|À quelle heure prends-tu ton déjeuner le week-end ?"
+   "À quelle heure prends-tu ton petit-déjeuner le week-end ?|À quelle heure prends-tu ton déjeuner le week-end ?",
+   "Combien de minutes laisses-tu infuser ton thé ?|Combien de minutes laisses-tu refroidir ton café ?"
   ],
   "Gages": [
    "Imite le Bluffeur démasqué d'un film policier pendant 15 secondes.",
@@ -297,7 +301,9 @@
    "Danse dix secondes sans t'arrêter sur la musique que le groupe choisit pour toi.",
    "Montre à la caméra l'objet le plus étrange de ta pièce et invente son histoire en vingt secondes.",
    "Présente ton téléphone comme une relique sacrée exposée dans un musée, en vingt secondes.",
-   "Fais le bruitage complet d'une porte qui grince, d'un orage et d'un chat en colère, en quinze secondes."
+   "Fais le bruitage complet d'une porte qui grince, d'un orage et d'un chat en colère, en quinze secondes.",
+   "Fais le reportage animalier du joueur à ta gauche pendant quinze secondes, voix chuchotée façon documentaire.",
+   "Explique en vingt secondes, avec le plus grand sérieux, pourquoi les chaussettes dépareillées sont l'avenir de la mode."
   ]
  }
 }

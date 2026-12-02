@@ -75,7 +75,10 @@
    "Dans une piscine privée éclairée à la bougie, en pleine nuit|eau,nuit,luxe,chaud",
    "Dans un wagon-lit de train de nuit, rideau bien tiré|transport,nuit,voyage,insolite",
    "Dans un observatoire astronomique désert, sous la coupole ouverte|nuit,insolite,hauteur,risque",
-   "Sur un voilier ancré dans une crique déserte, au coucher du soleil|eau,dehors,nature,luxe,voyage"
+   "Sur un voilier ancré dans une crique déserte, au coucher du soleil|eau,dehors,nature,luxe,voyage",
+   "Dans un phare désaffecté, tout en haut, pendant la tempête|hauteur,eau,insolite,nuit",
+   "Dans un hammam privatisé, vapeur si épaisse qu'on se devine à peine|chaud,eau,luxe",
+   "Sur la banquette arrière d'une voiture garée face à la mer|transport,dehors,eau,risque"
   ],
   "Tenue": [
    "De la lingerie en dentelle, à retirer avec les dents|lingerie,doux,minimal",
@@ -146,7 +149,9 @@
    "Un tailleur strict avec des bas résille cachés dessous|chic,noir,lingerie,chaussures",
    "Un kimono en soie rouge noué à la taille, rien en dessous|doux,couleur,minimal",
    "Un pull en grosse maille porté comme une robe, jambes nues|doux,quotidien,minimal",
-   "Une combinaison de sport moulante, fermeture éclair à moitié descendue|sport,noir,minimal"
+   "Une combinaison de sport moulante, fermeture éclair à moitié descendue|sport,noir,minimal",
+   "Une salopette en jean portée à même la peau, une bretelle défaite|quotidien,minimal,couleur",
+   "Un uniforme de pompier, bretelles sur le torse nu|uniforme,deguisement,couleur"
   ],
   "Jeu de rôle": [
    "Le patron et l'assistant(e) qui reste tard pour lui plaire|autorite,metier,travail,interdit",
@@ -217,7 +222,9 @@
    "Deux inconnus coincés une heure dans un ascenseur en panne|inconnus,interdit,seduction",
    "Le pilote et son passager, escale d'une nuit à l'hôtel|metier,uniforme,voyage,nuit",
    "Le moniteur de plongée et sa cliente, seuls sur le bateau|metier,voyage,seduction,interdit",
-   "Deux ex-collègues qui se recroisent au mariage d'un ami|connus,seduction,travail"
+   "Deux ex-collègues qui se recroisent au mariage d'un ami|connus,seduction,travail",
+   "Le garde du corps et la star qu'il protège cette nuit|metier,celebrite,interdit,nuit",
+   "Deux voisins de palier qui se croisent enfin sans prétexte, à minuit|connus,seduction,nuit"
   ],
   "Ambiance": [
    "Les yeux bandés, à deviner chaque caresse|sens,attente,controle",
@@ -288,7 +295,9 @@
    "Une nuit où l'un décide tout, l'autre dit oui ou stop|controle,jeu,attente",
    "Un réveil tout en douceur, par des baisers le long du dos|matin,douceur,surprise,sens",
    "Une playlist lente, avec interdiction d'aller plus vite que la musique|musique,attente,controle,duree",
-   "Une soirée où chaque vêtement retiré se gagne à pile ou face|jeu,attente,surprise"
+   "Une soirée où chaque vêtement retiré se gagne à pile ou face|jeu,attente,surprise",
+   "Un jeu de dés où chaque chiffre désigne où embrasser|jeu,surprise,sens",
+   "Une soirée où l'on n'a le droit de communiquer qu'en chuchotant|voix,attente,douceur"
   ],
   "Gages": [
    "Fais un massage de 3 minutes au gagnant.",
@@ -362,7 +371,8 @@
    "Murmure au gagnant les trois mots que tu aimerais entendre au début de ce fantasme.",
    "Décris au gagnant, en une seule phrase lente, le premier endroit où tu poserais ta main dans ce fantasme.",
    "Choisis la musique qui accompagnerait ce fantasme et fais-en écouter dix secondes au gagnant en le regardant.",
-   "Dis au gagnant, à voix basse, ce que tu porterais pour lui ouvrir la porte dans ce fantasme."
+   "Dis au gagnant, à voix basse, ce que tu porterais pour lui ouvrir la porte dans ce fantasme.",
+   "Raconte au gagnant, en trois phrases, comment ce fantasme commencerait si tu l'organisais ce soir."
   ]
  },
  "questions": {
