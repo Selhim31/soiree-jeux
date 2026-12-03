@@ -81,7 +81,8 @@
    "Quelle appli utilises-tu le plus ?|Quelle appli supprimerais-tu en premier ?",
    "Quelle chanson mets-tu pour te donner du courage ?|Quelle chanson te donne envie de changer de station ?",
    "Quel film peux-tu revoir sans jamais te lasser ?|Quel film as-tu abandonné au bout de vingt minutes ?",
-   "Quel plat sais-tu cuisiner les yeux fermés ?|Quel plat as-tu raté au point de le jeter ?"
+   "Quel plat sais-tu cuisiner les yeux fermés ?|Quel plat as-tu raté au point de le jeter ?",
+   "Quel souvenir de vacances racontes-tu le plus souvent ?|Quel souvenir de vacances préférerais-tu oublier ?"
   ],
   "Proches": [
    "Combien de temps tu pourrais rester sous la douche ?|Combien de temps tu pourrais rester dans un bain ?",
@@ -155,7 +156,9 @@
    "Combien de clés as-tu sur ton trousseau ?|Combien de ces clés sais-tu encore à quoi elles servent ?",
    "Combien de bonnets as-tu ?|Combien de paires de gants as-tu ?",
    "Combien de paires de lunettes de soleil as-tu ?|Combien de paires de lunettes de soleil as-tu cassées ou perdues ?",
-   "Combien de tote bags as-tu chez toi ?|Combien de boîtes de conserve as-tu dans tes placards ?"
+   "Combien de tote bags as-tu chez toi ?|Combien de boîtes de conserve as-tu dans tes placards ?",
+   "Combien de mugs as-tu dans ta cuisine ?|Combien de verres à vin as-tu dans ta cuisine ?",
+   "Combien d'applis de messagerie as-tu sur ton téléphone ?|Combien d'applis de streaming as-tu sur ton téléphone ?"
   ],
   "Très proches": [
    "Combien de cafés tu bois par jour ?|Combien de verres d'eau tu bois par jour ?",
@@ -230,7 +233,9 @@
    "Quel est ton plat préféré au restaurant ?|Quel plat commandes-tu le plus souvent en livraison ?",
    "Quelle est ta garniture de pizza préférée ?|Quelle garniture ajoutes-tu toujours en supplément ?",
    "À quelle heure prends-tu ton petit-déjeuner le week-end ?|À quelle heure prends-tu ton déjeuner le week-end ?",
-   "Combien de minutes laisses-tu infuser ton thé ?|Combien de minutes laisses-tu refroidir ton café ?"
+   "Combien de minutes laisses-tu infuser ton thé ?|Combien de minutes laisses-tu refroidir ton café ?",
+   "À quelle température règles-tu ton chauffage en hiver ?|À quelle température aimes-tu l'eau de ta douche, sur une échelle de 1 à 10 ?",
+   "Combien de fois appuies-tu sur « répéter » le matin ?|Combien de minutes mets-tu à sortir du lit après ton réveil ?"
   ],
   "Gages": [
    "Imite le Bluffeur démasqué d'un film policier pendant 15 secondes.",
@@ -303,7 +308,9 @@
    "Présente ton téléphone comme une relique sacrée exposée dans un musée, en vingt secondes.",
    "Fais le bruitage complet d'une porte qui grince, d'un orage et d'un chat en colère, en quinze secondes.",
    "Fais le reportage animalier du joueur à ta gauche pendant quinze secondes, voix chuchotée façon documentaire.",
-   "Explique en vingt secondes, avec le plus grand sérieux, pourquoi les chaussettes dépareillées sont l'avenir de la mode."
+   "Explique en vingt secondes, avec le plus grand sérieux, pourquoi les chaussettes dépareillées sont l'avenir de la mode.",
+   "Décris ta journée d'hier en vingt secondes, uniquement avec des titres de films.",
+   "Fais deviner un plat au groupe en le décrivant sans prononcer un seul ingrédient, en trente secondes."
   ]
  }
 }

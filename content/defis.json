@@ -683,7 +683,9 @@
    "{p}, regarde {q} dans la caméra et décris-lui en dix secondes, sans sourire, le parfum que tu aimerais sentir dans son cou.",
    "{p}, envoie à {q} une photo de ton verre posé contre tes lèvres, regard par-dessus, rien d'autre dans le cadre (avec son accord).",
    "{p}, dis à {q} en trois mots, les yeux dans la caméra, ce qui t'a attiré·e chez lui ou elle la toute première fois.",
-   "{p}, envoie à {q} une photo de tes mains posées sur ta ceinture, rien de plus dans le cadre (avec son accord)."
+   "{p}, envoie à {q} une photo de tes mains posées sur ta ceinture, rien de plus dans le cadre (avec son accord).",
+   "{p}, envoie à {q} une photo de ton cou et de ton épaule, rien d'autre, avec une seule phrase pour légende (avec son accord).",
+   "{p}, en regardant {q} dans la caméra, décris en trois phrases le premier baiser que tu lui donnerais."
   ],
   "Explicite": [
    "{p}, enlève deux vêtements choisis par {q}, caméra on.",
@@ -981,7 +983,9 @@
    "{p}, dis à {q}, d'une voix lente, la phrase la plus osée que tu puisses inventer sans utiliser un seul mot vulgaire.",
    "{p}, envoie à {q} un message classant, du plus doux au plus brûlant, les trois endroits où tu voudrais sentir ses lèvres (avec son accord).",
    "{p}, envoie à {q} un message décrivant, minute par minute, les cinq premières minutes de votre prochaine nuit ensemble (avec son accord).",
-   "{p}, en regardant {q} dans la caméra, mime pendant dix secondes, sans un mot, ce que tu lui ferais s'il ou elle était à côté de toi."
+   "{p}, en regardant {q} dans la caméra, mime pendant dix secondes, sans un mot, ce que tu lui ferais s'il ou elle était à côté de toi.",
+   "{p}, envoie à {q} une photo de ta bouche en train de mordiller ta lèvre, avec pour seule légende l'heure à laquelle tu penses à lui ou elle (avec son accord).",
+   "{p}, pour {q}, retire lentement un vêtement devant la caméra en le ou la regardant dans les yeux, sans un mot."
   ]
  },
  "adult": false,
@@ -1081,7 +1085,8 @@
    "{p}, envoie à {q} un vocal de 10 secondes où tu dis son prénom de ta voix la plus séduisante (avec son accord).",
    "{p}, envoie à {q} une photo de ton regard le plus intense, éclairé seulement par la lumière de ton téléphone (avec son accord).",
    "{p}, envoie à {q} une photo de ton verre posé contre tes lèvres, regard par-dessus, rien d'autre dans le cadre (avec son accord).",
-   "{p}, envoie à {q} une photo de tes mains posées sur ta ceinture, rien de plus dans le cadre (avec son accord)."
+   "{p}, envoie à {q} une photo de tes mains posées sur ta ceinture, rien de plus dans le cadre (avec son accord).",
+   "{p}, envoie à {q} une photo de ton cou et de ton épaule, rien d'autre, avec une seule phrase pour légende (avec son accord)."
   ],
   "Explicite": [
    "{p}, montre-toi en lingerie ou caleçon dans ta pose la plus sexy 10 secondes, filme-toi et envoie la vidéo à {q} (avec son accord).",
@@ -1165,7 +1170,8 @@
    "{p}, envoie à {q} un vocal de 15 secondes où tu racontes ce que tu porterais sous ton manteau pour le ou la retrouver (avec son accord).",
    "{p}, programme pour {q} un message qui arrivera dans une heure et qui raconte ce que tu aurais aimé faire avec lui ou elle pendant cette heure-là (avec son accord).",
    "{p}, envoie à {q} un message classant, du plus doux au plus brûlant, les trois endroits où tu voudrais sentir ses lèvres (avec son accord).",
-   "{p}, envoie à {q} un message décrivant, minute par minute, les cinq premières minutes de votre prochaine nuit ensemble (avec son accord)."
+   "{p}, envoie à {q} un message décrivant, minute par minute, les cinq premières minutes de votre prochaine nuit ensemble (avec son accord).",
+   "{p}, envoie à {q} une photo de ta bouche en train de mordiller ta lèvre, avec pour seule légende l'heure à laquelle tu penses à lui ou elle (avec son accord)."
   ]
  },
  "orig": {

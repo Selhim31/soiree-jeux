@@ -132,7 +132,9 @@
    "Devinez combien de plantes {p} a déjà laissé mourir chez lui ou chez elle !",
    "Estimez combien de photos {p} a dans sa galerie en ce moment !",
    "Estimez combien de chargeurs de téléphone {p} a perdus ou oubliés quelque part !",
-   "Estimez combien de parapluies {p} a perdus ou oubliés quelque part depuis qu'il ou elle est adulte !"
+   "Estimez combien de parapluies {p} a perdus ou oubliés quelque part depuis qu'il ou elle est adulte !",
+   "Estimez combien de paires de talons ou de chaussures habillées {p} n'a jamais portées plus de deux fois !",
+   "Estimez combien de fois {p} a déjà changé les meubles de place dans son salon !"
   ],
   "Coquin": [
    "Estimez l'âge de {p} à son premier baiser !",
@@ -260,7 +262,9 @@
    "Devinez combien de minutes a duré le plus long appel téléphonique de {p} avec un crush !",
    "Estimez combien de premiers rendez-vous {p} a eus depuis le début de l'année !",
    "Estimez combien de messages {p} a déjà envoyés à un crush en une seule soirée !",
-   "Estimez en combien de secondes {p} répond quand son crush lui écrit enfin !"
+   "Estimez en combien de secondes {p} répond quand son crush lui écrit enfin !",
+   "Estimez combien de verres de vin {p} accepte avant d'oser dire à quelqu'un qu'il ou elle lui plaît !",
+   "Estimez combien de personnes {p} a déjà embrassées pendant le même mois, record personnel !"
   ],
   "Explicite": [
    "Estimez le nombre de partenaires de {p} !",
@@ -388,7 +392,9 @@
    "Estimez combien de fois {p} a remis ça dans la même nuit lors de sa meilleure soirée à deux !",
    "Estimez combien de minutes a duré la plus longue douche à deux de {p} !",
    "Estimez combien de minutes {p} aime faire durer les préliminaires idéalement !",
-   "Estimez combien de minutes {p} a déjà passé à s'embrasser sans aller plus loin, record personnel !"
+   "Estimez combien de minutes {p} a déjà passé à s'embrasser sans aller plus loin, record personnel !",
+   "Estimez combien de tenues {p} essaierait avant une nuit qu'il ou elle sait déjà torride !",
+   "Estimez à quel âge {p} a acheté son premier sex-toy !"
   ]
  },
  "gold": {
@@ -464,7 +470,8 @@
    "Estimez combien de fois {p} a déjà fait l'amour en une seule nuit, record personnel !",
    "Devinez combien de tenues ou accessoires coquins {p} possède en ce moment !",
    "Estimez combien de fois {p} a remis ça dans la même nuit lors de sa meilleure soirée à deux !",
-   "Estimez combien de minutes {p} aime faire durer les préliminaires idéalement !"
+   "Estimez combien de minutes {p} aime faire durer les préliminaires idéalement !",
+   "Estimez à quel âge {p} a acheté son premier sex-toy !"
   ]
  },
  "orig": {

@@ -141,7 +141,9 @@
    "Quelle petite victoire de cette semaine te rend secrètement très fier·ère ?",
    "Quelle sortie aimerais-tu revivre exactement à l'identique, avec les mêmes personnes ?",
    "Quelle est la manie la plus attachante que tu aies remarquée chez quelqu'un de ce groupe ?",
-   "Quelle chanson connais-tu par cœur alors que tu ne l'as jamais aimée ?"
+   "Quelle chanson connais-tu par cœur alors que tu ne l'as jamais aimée ?",
+   "Quel petit rituel du quotidien te met de bonne humeur à coup sûr ?",
+   "Quel conseil reçu il y a longtemps te sert encore aujourd'hui ?"
   ],
   "Coquin": [
    "Qui est la personne la plus attirante de ce groupe selon toi ?",
@@ -280,7 +282,9 @@
    "Quelle est la phrase d'accroche la plus nulle à laquelle tu as quand même succombé ?",
    "Quelle est l'odeur sur quelqu'un qui te donne immédiatement envie de te rapprocher ?",
    "Quel est le message le plus audacieux que tu aies reçu de quelqu'un que tu ne soupçonnais pas du tout ?",
-   "Quelle est l'habitude chez quelqu'un qui te rend instantanément plus attiré·e, sans qu'il ou elle le sache ?"
+   "Quelle est l'habitude chez quelqu'un qui te rend instantanément plus attiré·e, sans qu'il ou elle le sache ?",
+   "Quel détail dans la façon d'écrire de quelqu'un peut te faire craquer avant même de l'avoir vu ?",
+   "Quelle est la phrase qu'on t'a dite à l'oreille et que tu n'as jamais oubliée ?"
   ],
   "Explicite": [
    "Quel est ton fantasme que tu n'as jamais osé avouer ?",
@@ -420,7 +424,9 @@
    "Quelle pièce de la maison, à part la chambre, te donne le plus d'idées coquines ?",
    "Quel est le compliment murmuré pendant l'amour qui t'a le plus marqué·e ?",
    "Quelle est la partie de ton corps que tu adores qu'on découvre lentement, et pourquoi celle-là ?",
-   "Quelle est la scène de film qui t'a le plus troublé·e et que tu aimerais rejouer pour de vrai ?"
+   "Quelle est la scène de film qui t'a le plus troublé·e et que tu aimerais rejouer pour de vrai ?",
+   "Quel est le mot ou le surnom qu'on pourrait te murmurer pour que tu perdes tous tes moyens ?",
+   "Quel est le moment le plus inattendu où l'envie t'a pris·e au point de tout laisser tomber ?"
   ]
  },
  "gold": {
@@ -440,7 +446,8 @@
    "Quel est ton meilleur souvenir de premier baiser ?",
    "Quelle est ta pire technique de drague ?",
    "Quel est le message le plus osé que tu aies écrit puis effacé avant de l'envoyer ?",
-   "As-tu déjà eu un crush sur quelqu'un de cette soirée, même un tout petit peu ?"
+   "As-tu déjà eu un crush sur quelqu'un de cette soirée, même un tout petit peu ?",
+   "Quelle est la phrase qu'on t'a dite à l'oreille et que tu n'as jamais oubliée ?"
   ],
   "Explicite": [
    "Quel est ton fantasme avec un(e) inconnu(e) ?",
@@ -475,7 +482,8 @@
    "Quelle est la chose que tu aimes qu'on te fasse mais que tu n'oses jamais demander à voix haute ?",
    "Quelle limite pensais-tu avoir avant de découvrir que tu avais envie de la franchir ?",
    "Quel est le compliment murmuré pendant l'amour qui t'a le plus marqué·e ?",
-   "Quelle est la partie de ton corps que tu adores qu'on découvre lentement, et pourquoi celle-là ?"
+   "Quelle est la partie de ton corps que tu adores qu'on découvre lentement, et pourquoi celle-là ?",
+   "Quel est le mot ou le surnom qu'on pourrait te murmurer pour que tu perdes tous tes moyens ?"
   ]
  },
  "orig": {
